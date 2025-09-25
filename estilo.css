@@ -1,0 +1,63 @@
+body{
+    background-color: rgb(255, 255, 255);
+}
+
+.navbar-brand{
+    color: rgb(94, 54, 1);
+    font-size: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.cabec{
+    background-color: rgb(255, 218, 169);
+}
+.tenor-gif-embed{
+    height: 280px;
+    width: 40px;
+}
+
+.icone{
+    height: 100px;
+    width: 100px;
+    margin-right: 1110px;
+}
+
+
+.accordion-button {
+    background-color: rgb(219, 138, 72);   
+    color: white;             
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: rgb(219, 138, 72); 
+    color: white;
+}
+
+.carousel-item img {
+    max-width: 800px;   
+    max-height: 600px;  
+    margin: 0 auto;      
+}
+
+.btn-primary{
+    color: rgb(255, 255, 255);
+    background-color: rgb(219, 138, 72);
+}
+
+.card-container {
+    display: flex;     
+    gap: 20px;              
+    justify-content: center;  
+    flex-wrap: wrap;         
+}
+
+.card-text {
+    font-weight: normal; 
+}
+
+.btn-pesquisa {
+    background-color: rgb(219, 138, 72); 
+    color: white;              
+    border: none;       
+  }    
+
